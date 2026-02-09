@@ -20,10 +20,10 @@ AI/ML:    ["PyTorch", "TensorFlow", "DSPy", "LangGraph", "RL", "RAG", "ViT"]
 Cloud:    ["AWS", "Docker", "Firebase", "MLflow", "Metaflow"]
 Languages:["Python", "JavaScript/TS", "C++", "SQL"]
 Domains:  ["Agentic AI", "Biomedical ML", "MLOps", "LLM Safety"]
+```
+
+---
 
 ## Let's Connect
-
-- **Full CV**: [Mohammad_Tanvir_Hasan_CV.pdf](link-to-your-CV-hosted-online.pdf)
 - **Open to**: Research Scientist, AI Engineer, and LLM/Agentic AI roles (Internship • Full-time • 2026 Start)
-- **Best contact**: [LinkedIn DM](https://linkedin.com/in/yourprofile) or email (tanvir.hasan@email.com)
 - **Location**: Little Rock, AR | Remote-friendly | Relocation-flexible
