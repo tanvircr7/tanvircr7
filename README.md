@@ -5,14 +5,6 @@
 [![Portfolio](https://img.shields.io/badge/Website-3b5998?logo=google-chrome)](https://mtanvir.netlify.app)
 
 ---
-✅ **Proven impact in high-stakes AI**:  
-   - Boosted task completion by **130%** for smaller LLMs via RL optimization (Qwen)  
-   - Cut biomedical image analysis runtime by **50%** at Madabhushi Lab (Georgia Tech/Emory)  
-   - Increased RAG retrieval accuracy by **~75%** for UALR admissions chatbot  
-✅ **End-to-end ownership**: From research (biomarker validation, TLS segmentation) → production (Turfhub app, Upliftt AI agents)  
-✅ **Domain versatility**: Biomedical AI, multi-agent systems, MLOps, and LLM applications  
-
----
 
 ## Technical Toolkit
 ```python
